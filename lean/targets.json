@@ -9,5 +9,36 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261211-084025-CC4B-SymmetricExtensionCommunicationValueMultiplicativity",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "Let $k\\ge 1$ be an integer, and let $A_1,B_1,A_2,B_2$ be nonzero finite-dimensional complex Hilbert spaces. For every $R\\in\\mathrm{Sym}_k(A_1:B_1)$ and $Q\\in\\mathrm{Sym}_k(A_2:B_2)$, does\n$$\n\\operatorname{cv}_{\\mathrm{Sym}_k}(R\\otimes Q)\n=\n\\operatorname{cv}_{\\mathrm{Sym}_k}(R)\\operatorname{cv}_{\\mathrm{Sym}_k}(Q)\n$$\nhold? On the left, group the systems as $(A_1\\otimes A_2):(B_1\\otimes B_2)$ and use the same extension level $k$. Theorem Eight proves the case $k=1$.",
+          "title": "Multiplicativity of the symmetric extension relaxation of communication value",
+          "value": "This asks whether the relaxed communication value of a tensor product can be computed from the values of its factors at every level of the symmetric extension hierarchy specified in the paper."
+        },
+        "zh": {
+          "statement": "任取整数 $k\\ge 1$ 和非零有限维复希尔伯特空间 $A_1,B_1,A_2,B_2$。对任意 $R\\in\\mathrm{Sym}_k(A_1:B_1)$ 和 $Q\\in\\mathrm{Sym}_k(A_2:B_2)$，是否有\n$$\n\\operatorname{cv}_{\\mathrm{Sym}_k}(R\\otimes Q)\n=\n\\operatorname{cv}_{\\mathrm{Sym}_k}(R)\\operatorname{cv}_{\\mathrm{Sym}_k}(Q)\n$$\n成立？左侧按 $(A_1\\otimes A_2):(B_1\\otimes B_2)$ 分组，使用同一延拓阶数 $k$。原文定理八证明了 $k=1$ 的情形。",
+          "title": "对称延拓松弛下通信值的乘性",
+          "value": "本题检验原文对称延拓层级中的每一阶松弛是否都能由各因子的松弛通信值计算张量积的松弛通信值。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Eric Chitambar",
+          "Ian George",
+          "Brian Doolittle",
+          "Marius Junge"
+        ],
+        "locator": "Section Seven, subsection A, pages fourteen and fifteen of the first arXiv version, from the remarks on the symmetric extendable cone through equation one hundred five. arXiv 第一版第七节 A 小节第十四至十五页，从对称延拓锥的讨论起至式一百零五。",
+        "path": "README.md",
+        "prior_credit": "Eric Chitambar, Ian George, Brian Doolittle, and Marius Junge raise this extension of their Theorem Eight. The theorem proves multiplicativity for the positive partial transpose cone, which is the first level of their symmetric extension relaxation.",
+        "revision": "fe39f39340e85333b7ba2a55313e59f637e97d53",
+        "sha256": "4d8493ca26d5ebaaf53d725d62d4a0787f9df234621c46990497f03ca1bcc537"
+      },
+      "state": "preparing",
+      "target_digest": "612bb177c10a2866ccd3d73de79bf3973eb5478c4f7947a8a1ec179749f9b7aa"
+    }
+  }
 }
