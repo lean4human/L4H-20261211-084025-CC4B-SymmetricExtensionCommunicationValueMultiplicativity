@@ -24,6 +24,30 @@
           "value": "本题检验原文对称延拓层级中的每一阶松弛是否都能由各因子的松弛通信值计算张量积的松弛通信值。"
         }
       },
+      "review": {
+        "boundary_cases": "Zero extra copies gives level one. The permutation condition becomes automatic and tracing over the empty tail returns the original matrix. One dimensional factors and zero objective matrices are included.",
+        "correspondence": {
+          "conclusion": "The value for the tensor product equals the product of the two separate values at the common extension level after grouping the first systems together and the second systems together.",
+          "correspondence": "The number of extra copies plus one is the paper extension level. Finite coordinate spaces represent each Hilbert space. Matrix entries encode permutation invariance, partial trace, first copy partial transpose, trace normalization and the regrouped tensor product.",
+          "definitions": "The cone uses a positive semidefinite extension invariant under all permutations of the second system copies, with the given marginal and positive partial transpose on the first copy. The relaxed value optimizes the trace pairing over normalized tests in that cone.",
+          "hypotheses": "The statement ranges over every positive extension level, four nonzero finite dimensional complex Hilbert spaces and any two objective operators belonging to the cone at that same level on their respective spaces.",
+          "reviewer": "site-review-BX1T-TeSh2iybO_7sr2218fzN5f0XxNIky8-TCmaMxY",
+          "scope": "Theorem Eight is the first level case. Equation one hundred five is a dual formulation for a single objective at a general level. The neighboring single co-positive channel question concerns a different admissible pair in the positive partial transpose relaxation.",
+          "source_statement": "The paragraph on the symmetric extendable cone in Section Seven, subsection A, of the first arXiv version asks whether Theorem Eight extends to symmetric extendable operators at their corresponding relaxation level."
+        },
+        "dependencies": "The mathematical source is Section Seven, subsection A, pages fourteen and fifteen of the first arXiv version. Equations twelve and one hundred two and the dual variable in equation one hundred five resolve the normalization of the primal test. The target uses Mathlib for finite matrices, sums and the real supremum.",
+        "domains": "Four positive finite dimensions index complex matrices on the paired systems. The optimization takes the real trace pairing on normalized Hermitian tests, with both objective factors in the same specified extension cone.",
+        "evidence": {
+          "audit_sha256": "c0616ac65acde0a159547c9df659e4f307586e15a6e0ef8c1c32acbfa5c02341",
+          "owner_pull_request": 1,
+          "proposal_sha256": "aa130e6d5f7c45ee16aa97e375e8e2bde9d7e91e2456f059369f6fe6688fb563"
+        },
+        "nonvacuity": "The identity extension divided by the dimension of the first system and by one second system dimension factor for each discarded copy has the required normalized marginal. Feasible extensions form a nonempty compact set because they are positive semidefinite with fixed trace and satisfy closed constraints.",
+        "preparer": "site-publication-fe39f39340e85333b7ba2a55313e59f637e97d53",
+        "reviewer": "site-review-BX1T-TeSh2iybO_7sr2218fzN5f0XxNIky8-TCmaMxY",
+        "source_sha256": "4d8493ca26d5ebaaf53d725d62d4a0787f9df234621c46990497f03ca1bcc537",
+        "target_digest": "612bb177c10a2866ccd3d73de79bf3973eb5478c4f7947a8a1ec179749f9b7aa"
+      },
       "source": {
         "authors": [
           "Eric Chitambar",
@@ -37,7 +61,7 @@
         "revision": "fe39f39340e85333b7ba2a55313e59f637e97d53",
         "sha256": "4d8493ca26d5ebaaf53d725d62d4a0787f9df234621c46990497f03ca1bcc537"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "612bb177c10a2866ccd3d73de79bf3973eb5478c4f7947a8a1ec179749f9b7aa"
     }
   }

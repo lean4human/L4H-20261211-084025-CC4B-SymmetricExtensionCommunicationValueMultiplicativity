@@ -1,0 +1,97 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "One dimensional systems are included. Zero extra copies represents the first level and both zero matrices are permitted as objective factors.",
+      "clause": "common-level-and-domains",
+      "conclusion": "The common level and the two objective memberships are the premises of the multiplicativity equality for the specified pair.",
+      "definitions": "The source level is the number of extra copies plus one. A finite orthonormal basis identifies each finite dimensional complex Hilbert space with the corresponding coordinate space.",
+      "dependencies": "Theorem Eight supplies the two operator input domains at the first level and the immediately following symmetric extension paragraph replaces the cones at the common level.",
+      "hypotheses": "Each of the four dimensions is strictly positive and each objective belongs to the extension cone for its own system pair at the common level.",
+      "nonvacuity": "The zero matrix has the zero extension in every dimension and at every level. Positive dimensions also admit identities with symmetric positive extensions.",
+      "quantifiers": "Every natural number of extra copies is quantified together with four natural dimensions, then all objective matrix pairs are quantified at those dimensions.",
+      "scope_and_credit": "Chitambar, George, Doolittle and Junge raise the common level question for operators. Its premises require cone membership and impose no channel normalization.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "A single copy produces the original bipartite system. The zero matrix and identity are legitimate positive semidefinite extensions before normalization.",
+      "clause": "positive-bipartite-extension",
+      "conclusion": "The positivity test encodes the usual positive semidefinite cone. The marginal of such an extension is itself positive semidefinite.",
+      "definitions": "The extension is Hermitian with nonnegative quadratic forms on all complex vectors. Its matrix indices are the first system and a tuple of copies of the second system.",
+      "dependencies": "Section Seven, subsection A, page fourteen defines the cone of extendable operators with a positive semidefinite extension on the full tensor product.",
+      "hypotheses": "The original fixed paper requires a positive semidefinite extension. Its remaining constraints are the permutation, marginal and first copy transpose conditions audited below.",
+      "nonvacuity": "The zero extension witnesses cone membership of the zero operator, and the identity extension is a positive semidefinite candidate for a normalized test.",
+      "quantifiers": "Cone membership requires an existential complex extension for each matrix on a fixed bipartite coordinate system and at the chosen extension level.",
+      "scope_and_credit": "The operator cone on page fourteen is attributed to the four paper authors as used in their question, including positivity on the full tensor product space.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The one copy permutation group is trivial. At higher levels an inverse convention for the permutation leaves the universal condition unchanged.",
+      "clause": "permutation-invariance",
+      "conclusion": "The matrix is invariant under all permutation conjugations. Its support is allowed to span both symmetric and other invariant subspaces.",
+      "definitions": "Simultaneous precomposition of both copy tuples by a permutation represents conjugation by a permutation matrix, up to taking the inverse permutation.",
+      "dependencies": "The first numbered condition in the cone definition on page fourteen requires invariance under the action of the full permutation group.",
+      "hypotheses": "The first system coordinate remains unchanged. The condition is imposed on the same positive semidefinite witness used for the other cone requirements.",
+      "nonvacuity": "Every scalar multiple of the full identity is invariant under permutation matrices, which includes the normalized identity construction.",
+      "quantifiers": "The condition ranges over every permutation of the second system copies and over every row and column index of the extension.",
+      "scope_and_credit": "The source imposes permutation invariance. The coordinate condition implements that requirement without strengthening it to support on the symmetric subspace.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "With no copies to discard there is exactly one empty tuple, so the matrix is returned unchanged under the single copy identification.",
+      "clause": "retained-copy-marginal",
+      "conclusion": "The resulting marginal is the original matrix, entry by entry, as required by the second numbered condition in the source.",
+      "definitions": "The copies function prepends the retained coordinate to the discarded tuple. Using the same tuple on both sides is the coordinate definition of the partial trace.",
+      "dependencies": "The second numbered condition on page fourteen fixes the marginal. It is distinct from tracing out the first system to normalize the optimization variable.",
+      "hypotheses": "The trace is over the second through the last copy of the second system and retains the first system and the first copy.",
+      "nonvacuity": "The marginal of the identity extension is a positive scalar multiple of the identity on the retained systems and has the expected dimension factor.",
+      "quantifiers": "For every pair of original bipartite matrix indices, the marginal sums the extension entries over every tuple of discarded copy indices.",
+      "scope_and_credit": "The retained marginal follows the numbering of copies in the authors’ cone definition. Lean uses coordinate zero for their first copy.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At level one the transposed extension becomes the usual partial transpose on the second system of the original bipartite operator.",
+      "clause": "positive-first-copy-partial-transpose",
+      "conclusion": "The transposed extension is positive semidefinite precisely in the sense required by the third numbered condition of the source definition.",
+      "definitions": "The first second-system copy coordinate is exchanged between row and column while the first system and all remaining coordinates stay in place.",
+      "dependencies": "The third numbered condition on page fourteen specifies ordinary transpose on the retained second-system copy within the full extension.",
+      "hypotheses": "This is partial transpose in the chosen coordinate basis and is imposed in addition to positivity of the untransposed extension.",
+      "nonvacuity": "The identity extension is fixed by this transpose. Both positivity tests are thus consistent with the normalized identity candidate.",
+      "quantifiers": "The second positivity test applies to the matrix obtained from the same extension on every pair of full matrix indices.",
+      "scope_and_credit": "The requirement is the first copy positivity condition of the authors’ extension cone. It does not add partial transpose tests on multiple copies.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At the first level the constraint specializes to the positive partial transpose primal program. One dimensional factors still give defined trace normalization.",
+      "clause": "normalized-relaxed-value",
+      "conclusion": "The matrix score uses the product trace. Nonempty compactness of the normalized extension set and continuity of the trace pairing yield the maximum stated in the manuscript.",
+      "definitions": "The value is the real supremum of the trace pairing. On the admissible objective domain both matrices are Hermitian and the trace pairing is already real.",
+      "dependencies": "Equation one hundred one prints the objective in its constraint line. Equation one hundred two, equation twelve and the identity multiplier in equation one hundred five identify the normalized test as intended.",
+      "hypotheses": "The test matrix is extendable at the same level and its partial trace over the first system equals the identity on the second system, entry by entry.",
+      "nonvacuity": "A suitably scaled identity extension supplies a feasible point. Normalization fixes its trace and the trace of all other feasible extensions at the dimension of the second system.",
+      "quantifiers": "At a fixed level and for a fixed objective, the set of real scores ranges over every test matrix in the extension cone with normalized first system trace.",
+      "scope_and_credit": "The conic relaxation is the authors’ trace objective with a symmetric extendable test. The coordinate real supremum represents that value on the objective domain of the posed question.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Theorem Eight supplies the first level as a written special case for positive partial transpose objectives. The question includes all higher positive levels.",
+      "clause": "regrouped-tensor-equality",
+      "conclusion": "The registered proposition is equality, so it requires both bounds. A pair violating equality at an admissible level would answer the question negatively.",
+      "definitions": "Each product entry takes the first input and output coordinates for the first factor and the second input and output coordinates for the second factor.",
+      "dependencies": "Theorem Eight states the product identity for the first cone and the symmetric extension discussion on pages fourteen and fifteen expressly proposes extending it.",
+      "hypotheses": "All three optimizations use the common extension level. The left objective is the tensor product after grouping the first systems and grouping the second systems.",
+      "nonvacuity": "Each factor has a nonempty compact normalized feasible set. The grouped system has positive dimensions and admits the same construction.",
+      "quantifiers": "For every allowed level, dimensions and objective pair the single equality compares the joint optimum against the product of the two factor optima.",
+      "scope_and_credit": "The four authors give the first level proof and the general dual program. Their suggested extension is the independently stated question formalized here.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "aa130e6d5f7c45ee16aa97e375e8e2bde9d7e91e2456f059369f6fe6688fb563",
+  "repository": "lean4human/L4H-20261211-084025-CC4B-SymmetricExtensionCommunicationValueMultiplicativity",
+  "reviewer_operation": "site-review-BX1T-TeSh2iybO_7sr2218fzN5f0XxNIky8-TCmaMxY",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The audit covers the arbitrary common level, the four finite dimensions and both objective memberships, all conditions of the extension cone, the normalized trace optimization and the full regrouped product equality. Theorem Eight establishes the first level. The discussion through equation one hundred five identifies the remaining extension of that result as the authors’ question. The adjacent co-positive channel question and the earlier entanglement-assisted upper bound have separate premises and conclusions.",
+  "source_digest": "4d8493ca26d5ebaaf53d725d62d4a0787f9df234621c46990497f03ca1bcc537",
+  "target_id": "proposition"
+}
